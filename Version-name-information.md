@@ -17,4 +17,5 @@ Once we consider that the 1.0-alpha branch is stable enough, it will be promoted
 
 # After the 1.0 release  
 ## Development cycle and release schedules  
-After the 1.0 stable release, the beta channel will be one release ahead of the stable channel, and the alpha channel will be one release ahead of the beta channel.
+After the 1.0 stable release, the beta channel will be one release ahead of the stable channel, and the alpha channel will be one release ahead of the beta channel.  
+![Illustrative chart](https://raw.githubusercontent.com/JonathanPrecise/FloatingWindows/0.1alpha/wiki_res/version_chart.png)
