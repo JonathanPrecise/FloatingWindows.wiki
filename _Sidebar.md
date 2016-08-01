@@ -1,1 +1,0 @@
-[Issue tracker](https://github.com/JonathanPrecise/FloatingWindows/issues)
