@@ -2,6 +2,10 @@
 
 This project was made/built in Android Studio 2.2 Preview 3 for Windows, which can be found [here](http://tools.android.com/download/studio/builds/2-2-preview-3). No other version has been tested as of now. If anyone can report success/failure on other Android Studio versions, feel free to write to jonathan.precise@jonathan-apps.com, or to make a pull-request.
 
+
+***
+
+
 ## Known issues with Android Studio 2.2 Preview and FloatingWindows
 ### EditText (or anything with nine-patches) crashes in API 21 (Android 5.0), shows incorrectly in API 20 (Android 4.4 Kitkat) and below
 
@@ -30,6 +34,10 @@ In Instant Run, the classes aren't included in the app itself, which will cause 
 
 #### Workaround
 In Windows, go to `File -> Settings`. Afterwards, in `Build, Execution, Deployment` go to `Instant Run`, and uncheck everything.
+
+
+***
+
 
 ## Building
 Clone this repository with `git clone` or with your preferred Git frontend. GitHub Desktop works fine.
